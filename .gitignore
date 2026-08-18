@@ -1,0 +1,10 @@
+# 依赖与构建产物
+node_modules/
+*.tgz
+
+# 凭据：绝不提交 .npmrc（内含发布令牌）
+.npmrc
+
+# 系统/编辑器杂项
+.DS_Store
+Thumbs.db
