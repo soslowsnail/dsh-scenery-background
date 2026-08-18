@@ -1,5 +1,8 @@
 # dsh-scenery-background
 
+[![npm version](https://img.shields.io/npm/v/dsh-scenery-background)](https://www.npmjs.com/package/dsh-scenery-background)
+[![license](https://img.shields.io/npm/l/dsh-scenery-background)](https://github.com/soslowsnail/dsh-scenery-background/blob/main/LICENSE)
+
 山海背景每日轮换插件：给 DeepSeek Harness Web 界面加上**唯美的山·海大美景色背景**。
 
 ## 功能
@@ -14,12 +17,14 @@
 ## 安装
 
 ```bash
+# npm 已发布（推荐）
+dsh plugin --profile web add dsh-scenery-background
+
+# GitHub 直装
+dsh plugin --profile web add "github:soslowsnail/dsh-scenery-background"
+
 # 本地目录安装（开发/自用）
 dsh plugin --profile web add "file:/绝对路径/dsh-scenery-background"
-
-# 或发布到 npm / GitHub 后：
-dsh plugin --profile web add dsh-scenery-background
-dsh plugin --profile web add "github:<你的用户名>/dsh-scenery-background"
 ```
 
 安装后**重启 `dsh web`** 生效（声明了 `dsh.bundle`，会自动挂入 profile 层栈）。
