@@ -1,0 +1,4 @@
+# dsh-scenery-background bundle patch: insert this plugin's client row.
+- insert:
+    - id: dsh-scenery-background
+      name: 'dsh-scenery-background'
